@@ -1,0 +1,35 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.p1 {
+  font-weight: 700;
+  display: flex;
+  width: 75%;
+}
+.head1 {
+  display: flex;
+  flex-direction: row;
+  margin-left: 120px;
+  margin-top: 12px;
+  margin-bottom: 12px;
+}
+.head2 {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+  gap: 48px;
+
+}
+.sec1{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+
+
+}
+.m1{
+    width: 486px;
+    height: 408px;
+}
